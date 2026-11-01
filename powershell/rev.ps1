@@ -1,4 +1,4 @@
-$client = New-Object System.Net.Sockets.TCPClient("127.0.0.1", 9001)
+$client = New-Object System.Net.Sockets.TCPClient("192.168.18.5", 9001)
 $stream = $client.GetStream()
 $writer = New-Object System.IO.StreamWriter($stream)
 $reader = New-Object System.IO.StreamReader($stream)
